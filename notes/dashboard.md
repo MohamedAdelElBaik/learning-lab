@@ -51,10 +51,13 @@ views:
       - status
       - next
     sort:
+      - property: status
+        direction: DESC
       - property: round
         direction: ASC
       - property: file.name
         direction: ASC
+
 ```
 
 ## Frontend
