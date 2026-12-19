@@ -1,7 +1,6 @@
 ---
 track: frontend
-round:
-stage: 1-2 - Foundations + Framework
+round: 0
 point: 1
 status: todo
 issue:

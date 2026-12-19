@@ -1,7 +1,6 @@
 ---
 track: backend
 round:
-stage:
 point:
 status: todo
 issue:
@@ -12,8 +11,8 @@ tags:
 
 # {{title}}
 
-> Backend notes fill `round`. Frontend notes fill `stage` + `point` (from `frontend/00-roadmap.md`).
-> Leave the other fields empty. Delete this line block when done.
+> `round`: the round I study this in (see `roadmap.md`). Frontend notes also fill `point` (from `frontend/00-roadmap.md`).
+> Backend notes leave `point` empty. Delete these two lines when done.
 
 ## 1. Quick overview
 

@@ -265,9 +265,8 @@ Template:
 ````markdown
 ---
 track: backend          # backend / frontend
-round: 1                # backend notes only
-stage:                  # frontend notes only, e.g. "3 - Data layer"
-point:                  # frontend notes only, e.g. 8 (or 7.1 for side points)
+round: 1                # the round I study it in (backend and frontend)
+point:                  # frontend only: work roadmap number, e.g. 8 (7.1 for 7a)
 status: todo            # todo / learning / done
 issue:                  # GitHub issue in ticket-booking, if any
 next:                   # e.g. ticket-booking#14, filled when done
@@ -324,9 +323,13 @@ What confused me, and how I understood it.
 
 ### Learning progress: Obsidian
 
-Each note's frontmatter (`track`, `round` or `stage`/`point`, `status`) feeds `dashboard.md`,
+Each note's frontmatter (`track`, `round`, `point` for frontend, `status`) feeds `dashboard.md`,
 built with Obsidian **Bases** (`base` code blocks, no plugin needed). Inside a note, the checkboxes
 in the Study path show progress inside that topic, and they are the learning tasks.
+
+`round` is the same field for both tracks: the round I study the note in. A frontend point gets
+the round `roadmap.md` lists it under. "Always on" points (16, 17, 22–25) get the round I'm in
+when a work task makes me study them.
 
 The dashboard has 5 tables: **In progress** (`status = learning`), **Backend** (sorted by round),
 **Frontend** (sorted by point), **To review** (notes tagged `#review`), and **Interview questions**

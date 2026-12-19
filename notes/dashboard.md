@@ -72,10 +72,12 @@ views:
     name: Frontend
     order:
       - file.name
-      - stage
+      - round
       - point
       - status
     sort:
+      - property: round
+        direction: ASC
       - property: point
         direction: ASC
 ```

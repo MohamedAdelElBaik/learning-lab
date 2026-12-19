@@ -1,7 +1,6 @@
 ---
 track: backend
 round: 0
-stage:
 point:
 status: todo
 issue: ticket-booking#1
