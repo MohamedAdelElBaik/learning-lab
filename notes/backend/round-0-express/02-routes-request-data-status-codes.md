@@ -40,7 +40,7 @@ which status code it should return, and why.
 ## 2. Study path
 
 ### - [ ] 2.1 Methods and status codes, from the server side ⏱ 30m
-**Read:** your note [07a · Network basics](../../frontend/07a-network-http-basics.md),
+**Read:** your note [07a · Network basics](../../frontend/round-2-auth-session/07a-network-http-basics.md),
 sections 4.4 and 4.5 (methods, status codes). This time read them as the one who **chooses**
 the code.
 **Recap:** The codes you'll use most:

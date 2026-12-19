@@ -38,7 +38,7 @@ your code. You can also say what Express adds on top of `node:http`.
 ## 2. Study path
 
 ### - [ ] 2.1 The request journey, now from the server side ⏱ 20m
-**Read:** your own note [07a · Network basics](../../frontend/07a-network-http-basics.md),
+**Read:** your own note [07a · Network basics](../../frontend/round-2-auth-session/07a-network-http-basics.md),
 sections 4.2 and 4.3 only (you studied them already, so just re-read them).
 **Recap:** The request is plain text over a TCP connection:
 

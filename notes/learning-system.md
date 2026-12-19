@@ -105,8 +105,9 @@ learning-lab/
 │   │   └── ...
 │   └── frontend/
 │       ├── 00-roadmap.md       ← my work frontend roadmap (points 1–29)
-│       ├── 07-nextjs-server-extras.md
-│       └── ...
+│       ├── round-0-foundations/
+│       ├── round-2-auth-session/
+│       └── ...             ← same round folders as backend, named by the round's frontend topic
 └── playgrounds/                ← one folder per small practice project
     ├── express-basics/
     ├── nest-basics/
