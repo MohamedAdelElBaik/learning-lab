@@ -393,8 +393,9 @@ Before an interview, open the "Interview questions" table and go through every n
       chunk, one reference per point, big topics split into smaller notes, a "My notes" section.
 - [ ] Open `notes/` as the vault in Obsidian, and redo phone sync (`help/mobile-sync.md`).
 - [ ] Log in to my **personal** GitHub with `gh` (not the work account).
-- [ ] Push `learning-lab` to GitHub (public).
-- [ ] Create `ticket-booking` repo (public), milestones `Round 0`–`Round 5`, labels, and a
+- [x] Push `learning-lab` to GitHub (public), using the `github-personal` SSH host.
+- [x] Create and push `ticket-booking` repo (public).
+- [ ] Add milestones `Round 0`–`Round 5`, labels, and a
       Project board with Auto-add on.
 - [x] Create Round 0 tasks: 4 backend notes (first server, routes and status codes, middleware
       and the event loop, review) + 1 frontend self-check note. Then start Day 1.
