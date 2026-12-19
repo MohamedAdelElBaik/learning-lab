@@ -13,7 +13,7 @@ aliases:
 
 # 01–06 · Foundations quick check
 
-> Round 0, frontend day. About 2 hours. Points 1–6 of the [work roadmap](00-roadmap.md).
+> Round 0, frontend day. About 2 hours. Points 1–6 of the [work roadmap](../00-roadmap.md).
 
 ## 1. Quick overview
 
