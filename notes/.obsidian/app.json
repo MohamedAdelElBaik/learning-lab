@@ -1,0 +1,11 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "readableLineLength": true,
+  "showLineNumber": true,
+  "attachmentFolderPath": "attachments",
+  "newFileLocation": "root",
+  "defaultViewMode": "preview",
+  "propertiesInDocument": "visible"
+}

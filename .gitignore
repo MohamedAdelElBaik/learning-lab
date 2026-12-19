@@ -1,0 +1,14 @@
+# Node
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Obsidian: personal UI state and plugin data (plugin data holds sync tokens)
+notes/.obsidian/workspace*.json
+notes/.obsidian/plugins/
+notes/.trash/
+
+# OS
+.DS_Store
+Thumbs.db
